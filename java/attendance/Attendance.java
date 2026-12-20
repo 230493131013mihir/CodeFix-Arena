@@ -5,6 +5,6 @@ public class Attendance {
 
     public static void main(String[] args) {
         System.out.println("Attendance: " + percentage(18, 20) + "%");
-        System.out.println("main end");
+        System.out.println("main method end");
     }
 }
