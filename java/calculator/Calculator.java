@@ -1,6 +1,6 @@
 public class Calculator {
     public static int divide(int a, int b) {
-        return a * b; // Intentional bug: should divide, not multiply.
+        return a / b; // Intentional bug: should divide, not multiply.
     }
 
     public static void main(String[] args) {
